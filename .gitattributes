@@ -1,0 +1,6 @@
+* -text
+*.c diff
+*.h diff
+*.md diff
+*.py diff
+*.ino diff
